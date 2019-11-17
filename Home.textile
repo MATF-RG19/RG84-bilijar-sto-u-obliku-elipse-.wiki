@@ -1,4 +1,4 @@
-# 1. Nedelja:
+# Nedelja:
 -nacrtana elipsa,pocetna i zavrsna pozicija(krugovi koji predstavljaju zize)
 -napravljena funkcija on keyboard
 -postavljena kamera 
