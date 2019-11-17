@@ -6,4 +6,4 @@
 -nisu lepo namestene granice odbijanja kruga 
 
   Plan za sledecu nedelju:
- -namestiti granice odbijanja
+-namestiti granice odbijanja
