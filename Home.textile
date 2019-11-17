@@ -5,5 +5,5 @@
 -pocetni krug moze da se krece pritiskom na taster g, pauzira na s, restartuje na r
 -nisu lepo namestene granice odbijanja kruga 
 
-Plan za sledecu nedelju:
--namestiti granice odbijanja
+  Plan za sledecu nedelju:
+  -namestiti granice odbijanja
