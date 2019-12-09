@@ -7,3 +7,13 @@
 
   Plan za sledecu nedelju:
 -namestiti granice odbijanja
+
+# Nedelja:
+-postavljene granice odbijanja
+-namesten vektor odbijanja
+-dodata opcija za promenu pocetnog ugla(jos mora da se doradi)
+
+  Plan za sledecu nedelju:
+-namestanje svetla
+-dodavanje opcija kod pocetne tacke 
+
