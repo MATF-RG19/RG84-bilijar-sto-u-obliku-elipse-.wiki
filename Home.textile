@@ -1,4 +1,4 @@
-# Nedelja:
+1. Nedelja:
 -nacrtana elipsa,pocetna i zavrsna pozicija(krugovi koji predstavljaju zize)
 -napravljena funkcija on keyboard
 -postavljena kamera 
@@ -8,7 +8,7 @@
   Plan za sledecu nedelju:
 -namestiti granice odbijanja
 
-## Nedelja:
+2. Nedelja:
 -postavljene granice odbijanja
 -namesten vektor odbijanja
 -dodata opcija za promenu pocetnog ugla(jos mora da se doradi)
