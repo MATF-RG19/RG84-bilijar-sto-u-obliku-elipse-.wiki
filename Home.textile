@@ -8,7 +8,7 @@
   Plan za sledecu nedelju:
 -namestiti granice odbijanja
 
-# Nedelja:
+## Nedelja:
 -postavljene granice odbijanja
 -namesten vektor odbijanja
 -dodata opcija za promenu pocetnog ugla(jos mora da se doradi)
