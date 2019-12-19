@@ -1,7 +1,6 @@
 1. Nedelja:
 -nacrtana elipsa,pocetna i zavrsna pozicija(krugovi koji predstavljaju zize)
 -napravljena funkcija on keyboard
--postavljena kamera 
 -pocetni krug moze da se krece pritiskom na taster g, pauzira na s, restartuje na r
 -nisu lepo namestene granice odbijanja kruga 
 
@@ -14,6 +13,14 @@
 -dodata opcija za promenu pocetnog ugla(jos mora da se doradi)
 
   Plan za sledecu nedelju:
--namestanje svetla
+-ubacivanje 3d modela stola
 -dodavanje opcija kod pocetne tacke 
+
+3. Nedelja:
+-dodate opcije za kameru
+-ubacen 3d model stola
+-poboljsana funkcija onKeyboard
+
+  Plan za sledecu nedelju:
+-namestanje svetla
 
