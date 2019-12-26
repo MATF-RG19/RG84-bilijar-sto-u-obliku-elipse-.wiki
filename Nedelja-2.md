@@ -1,4 +1,3 @@
-2. Nedelja:
 * postavljene granice odbijanja
 * namesten vektor odbijanja
 * dodata opcija za promenu pocetnog ugla(jos mora da se doradi)
