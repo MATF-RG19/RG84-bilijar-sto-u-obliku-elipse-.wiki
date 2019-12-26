@@ -4,6 +4,6 @@
 * nisu lepo namestene granice odbijanja kruga
 
 Plan za sledecu nedelju:
--namestiti granice odbijanja
+* namestiti granice odbijanja
 
 ![](https://github.com/MATF-RG19/RG84-bilijar-sto-u-obliku-elipse-/blob/master/Screenshots/Nedelja1.png)
